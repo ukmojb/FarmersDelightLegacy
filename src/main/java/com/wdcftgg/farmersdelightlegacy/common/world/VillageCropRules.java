@@ -20,7 +20,7 @@ public final class VillageCropRules {
     public static void replace(World world, List<BlockPos> positions) {
         for (BlockPos pos : positions) {
             IBlockState source = world.getBlockState(pos);
-            IBlockState target = replacement(source, world.getBiome(pos), new Random(MathHelper.getPositionRandom(pos)));
+            IBlockState target = replacement(source, world.getBiome(pos), new Random(MathHelper.getCoordinateRandom(pos.getX(), pos.getY(), pos.getZ())));
             if (source != target && ((BlockBush) target.getBlock()).canBlockStay(world, pos, target)) {
                 world.setBlockState(pos, target, 2);
             }
