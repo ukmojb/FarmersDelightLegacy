@@ -8,7 +8,8 @@
             "item": "minecraft:melon"
           },
           {
-            "item": "minecraft:sweet_berries"
+            "type": "forge:ore_dict",
+            "ore": "listAllberry"
           },
           {
             "item": "minecraft:apple"

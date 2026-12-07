@@ -88,7 +88,7 @@ public final class ModBlocks {
     public static final Block WILD_CABBAGES = register("wild_cabbages",
             new BlockWildCrop("farmersdelight:cabbage_seeds", 2, "farmersdelight:cabbage", 0.2F, null, 0, 0));
     public static final Block WILD_ONIONS = register("wild_onions",
-            new BlockWildCrop("farmersdelight:onion", 2, null, 0.0F, "minecraft:allium", 1, 3));
+            new BlockWildCrop("farmersdelight:onion", 2, null, 0.0F, "minecraft:red_flower@2", 1, 3));
     public static final Block WILD_TOMATOES = register("wild_tomatoes",
             new BlockWildCrop("farmersdelight:tomato_seeds", 2, "farmersdelight:tomato", 0.2F, null, 0, 0));
     public static final Block WILD_CARROTS = register("wild_carrots",

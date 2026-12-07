@@ -5,7 +5,8 @@
       "conditions": {
         "items": [
           {
-            "item": "minecraft:sweet_berries"
+            "type": "forge:ore_dict",
+            "ore": "cropSweetBerry"
           }
         ]
       },

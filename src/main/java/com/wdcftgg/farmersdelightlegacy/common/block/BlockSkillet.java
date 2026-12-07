@@ -21,6 +21,7 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.IBlockAccess;
 import net.minecraft.world.World;
 
+import javax.annotation.Nullable;
 import java.util.Random;
 
 public class BlockSkillet extends BlockHorizontal implements ITileEntityProvider {
@@ -115,6 +116,17 @@ public class BlockSkillet extends BlockHorizontal implements ITileEntityProvider
             return true;
         }
         return false;
+    }
+
+    @Override
+    public boolean removedByPlayer(IBlockState state, World world, BlockPos pos, EntityPlayer player, boolean willHarvest) {
+        return willHarvest || super.removedByPlayer(state, world, pos, player, willHarvest);
+    }
+
+    @Override
+    public void harvestBlock(World world, EntityPlayer player, BlockPos pos, IBlockState state, @Nullable TileEntity tileEntity, ItemStack tool) {
+        super.harvestBlock(world, player, pos, state, tileEntity, tool);
+        world.setBlockToAir(pos);
     }
 
     @Override

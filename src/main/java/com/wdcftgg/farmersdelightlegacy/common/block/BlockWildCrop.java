@@ -175,14 +175,16 @@ public class BlockWildCrop extends BlockBush implements IGrowable {
         }
 
         if (secondaryDropId != null && secondaryDropMax > 0) {
-            Item secondaryItem = resolveItem(secondaryDropId);
+            String[] itemAndMetadata = secondaryDropId.split("@", 2);
+            Item secondaryItem = resolveItem(itemAndMetadata[0]);
             if (secondaryItem != null) {
                 int amount = secondaryDropMin;
                 if (secondaryDropMax > secondaryDropMin) {
                     amount += random.nextInt(secondaryDropMax - secondaryDropMin + 1);
                 }
                 if (amount > 0) {
-                    drops.add(new ItemStack(secondaryItem, amount));
+                    int metadata = itemAndMetadata.length == 2 ? Integer.parseInt(itemAndMetadata[1]) : 0;
+                    drops.add(new ItemStack(secondaryItem, amount, metadata));
                 }
             }
         }

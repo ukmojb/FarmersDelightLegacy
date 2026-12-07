@@ -13,7 +13,7 @@
       "conditions": {
         "items": [
           {
-            "item": "minecraft:bricks"
+            "item": "minecraft:brick_block"
           }
         ]
       },

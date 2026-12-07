@@ -5,7 +5,8 @@
       "conditions": {
         "items": [
           {
-            "item": "minecraft:salmon"
+            "item": "minecraft:fish",
+            "data": 1
           }
         ]
       },
