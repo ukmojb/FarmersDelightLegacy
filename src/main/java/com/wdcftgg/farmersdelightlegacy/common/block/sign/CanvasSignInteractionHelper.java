@@ -1,6 +1,7 @@
 package com.wdcftgg.farmersdelightlegacy.common.block.sign;
 
 import com.wdcftgg.farmersdelightlegacy.common.Configuration;
+import com.wdcftgg.farmersdelightlegacy.common.compat.FarmersFutureDelightCompat;
 import com.wdcftgg.farmersdelightlegacy.common.compat.FluidloggingCompat;
 import com.wdcftgg.farmersdelightlegacy.common.network.ModNetworkHandler;
 import com.wdcftgg.farmersdelightlegacy.common.network.PacketOpenCanvasSignEditor;
@@ -17,12 +18,14 @@ import net.minecraft.stats.StatList;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.EnumActionResult;
 import net.minecraft.util.EnumHand;
+import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.SoundCategory;
 import net.minecraft.util.SoundEvent;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 import net.minecraftforge.event.entity.player.PlayerInteractEvent;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.common.registry.ForgeRegistries;
 import net.minecraftforge.fml.common.eventhandler.Event;
 import net.minecraftforge.fml.common.eventhandler.EventPriority;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
@@ -75,15 +78,19 @@ public final class CanvasSignInteractionHelper {
         ItemStack stack = player.getHeldItem(hand);
         if (allowItem && player.capabilities.allowEdit && !stack.isEmpty()) {
             boolean changed = false;
-            SoundEvent sound = SoundEvents.ENTITY_SMALL_SLIME_SQUISH;
+            String soundPath = "item.dye.use";
+            SoundEvent defaultSound = SoundEvents.ENTITY_SMALL_SLIME_SQUISH;
             if (ItemCategories.contains("fdHoneycomb", stack)) {
                 changed = sign.wax();
-                sound = SoundEvents.BLOCK_SLIME_PLACE;
+                soundPath = "item.honeycomb.wax_on";
+                defaultSound = SoundEvents.BLOCK_SLIME_PLACE;
             } else if (sign.hasText(front)) {
                 if (ItemCategories.contains("fdGlowInkSac", stack)) {
                     changed = sign.setGlowing(front, true);
+                    soundPath = "item.glow_ink_sac.use";
                 } else if (stack.getItem() == Items.DYE && stack.getMetadata() == 0 && sign.isGlowing(front)) {
                     changed = sign.setGlowing(front, false);
+                    soundPath = "item.ink_sac.use";
                 } else {
                     EnumDyeColor color = dyeColor(stack);
                     if (color != null) {
@@ -96,7 +103,9 @@ public final class CanvasSignInteractionHelper {
                 if (!player.capabilities.isCreativeMode) {
                     stack.shrink(1);
                 }
-                world.playSound(null, pos, sound, SoundCategory.BLOCKS, 1.0F, 1.0F);
+                ResourceLocation soundId = new ResourceLocation(FarmersFutureDelightCompat.MOD_ID, soundPath);
+                SoundEvent sound = ForgeRegistries.SOUND_EVENTS.getValue(soundId);
+                world.playSound(null, pos, sound != null ? sound : defaultSound, SoundCategory.BLOCKS, 1.0F, 1.0F);
                 return true;
             }
         }

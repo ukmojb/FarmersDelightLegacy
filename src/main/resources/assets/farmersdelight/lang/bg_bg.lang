@@ -249,7 +249,6 @@ farmersdelight.tooltip.hot_cocoa=Премахва 1 негативен ефек�
 farmersdelight.tooltip.melon_juice=Слабо моментално лечение
 tooltip.farmersdelight.placeable=Може да се поставя
 tooltip.farmersdelight.placeable_sneaking=Може да се поставя при приклякане
-farmersdelight.tooltip.debug_item=Предмет за дебъгване - не е предназначен за игра
 farmersdelight.advancement.root=Farmer's Delight
 farmersdelight.advancement.root.desc=Очаква ви свят от вкусотии!
 farmersdelight.advancement.craft_knife=Лов и билки

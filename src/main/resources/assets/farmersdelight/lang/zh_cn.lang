@@ -457,7 +457,6 @@ farmersdelight.configuration.unaffectedByRichSoil=沃土促生排除方块
 farmersdelight.configuration.unaffectedByRichSoil.tooltip=不接受沃土骨粉促生的方块。填写注册 ID，可用 @元数据 限定状态。
 farmersdelight.configuration.mushroomColonyGrowableOn=蘑菇群落生长地面
 farmersdelight.configuration.mushroomColonyGrowableOn.tooltip=允许蘑菇群落自然生长的地面。填写方块注册 ID，可用 @元数据 限定状态。
-farmersdelight.tooltip.debug_item=调试用物品 - 非供游玩使用
 subtitles.farmersdelight.block.cooking_pot.boil=厨锅：蒸煮
 subtitles.farmersdelight.block.cutting_board.place_item=物品：被放上砧板
 subtitles.farmersdelight.block.cutting_board.remove_item=物品：被取下砧板

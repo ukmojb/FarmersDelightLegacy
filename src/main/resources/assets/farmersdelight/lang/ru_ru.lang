@@ -352,7 +352,6 @@ tooltip.farmersdelight.placeable=Можно разместить
 tooltip.farmersdelight.placeable_sneaking=Можно разместить крадучись
 tile.farmersdelight.pale_oak_cabinet.name=Кладовая из бледного дуба
 tile.farmersdelight.tomatoes_on_rope.name=Томатная лоза на верёвке
-farmersdelight.tooltip.debug_item=Предмет для отладки — не предназначен для игры
 subtitles.farmersdelight.block.cooking_pot.boil=Варка в кухонном котле
 subtitles.farmersdelight.block.cutting_board.place_item=Предмет помещён на доску
 subtitles.farmersdelight.block.cutting_board.remove_item=Предмет убран с доски

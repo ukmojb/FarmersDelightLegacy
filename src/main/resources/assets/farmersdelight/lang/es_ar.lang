@@ -348,7 +348,6 @@ tile.farmersdelight.green_wall_hanging_canvas_sign.name=Cartel de pared colgante
 tile.farmersdelight.red_wall_hanging_canvas_sign.name=Cartel de pared colgante de lienzo rojo
 tile.farmersdelight.black_wall_hanging_canvas_sign.name=Cartel de pared colgante de lienzo negro
 tile.farmersdelight.tomatoes_on_rope.name=Enredadera de tomates colgada
-farmersdelight.tooltip.debug_item=Objeto de depuración — No está diseñado para la jugabilidad
 subtitles.farmersdelight.block.cooking_pot.boil=La olla hierve
 subtitles.farmersdelight.block.cutting_board.place_item=Un objeto es colocado en la tabla
 subtitles.farmersdelight.block.cutting_board.remove_item=Un objeto es sacado de la tabla

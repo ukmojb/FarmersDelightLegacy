@@ -350,7 +350,6 @@ tile.farmersdelight.green_wall_hanging_canvas_sign.name=壁中綠粗布懸牌
 tile.farmersdelight.red_wall_hanging_canvas_sign.name=壁中赤粗布懸牌
 tile.farmersdelight.black_wall_hanging_canvas_sign.name=壁中玄粗布懸牌
 tile.farmersdelight.tomatoes_on_ropes.name=繩上番茄藤
-farmersdelight.tooltip.debug_item=勘用之物 - 非供以嬉遊
 subtitles.farmersdelight.block.cooking_pot.boil=鼎烹
 subtitles.farmersdelight.block.cutting_board.place_item=物在俎
 subtitles.farmersdelight.block.cutting_board.remove_item=物下俎

@@ -350,7 +350,6 @@ tile.farmersdelight.green_wall_hanging_canvas_sign.name=초록색 벽 매다는 
 tile.farmersdelight.red_wall_hanging_canvas_sign.name=빨간색 벽 매다는 천 표지판
 tile.farmersdelight.black_wall_hanging_canvas_sign.name=검은색 벽 매다는 천 표지판
 tile.farmersdelight.tomatoes_on_rope.name=줄에 매달린 토마토 덩굴
-farmersdelight.tooltip.debug_item=디버그 아이템 - 게임 플레이용이 아님
 subtitles.farmersdelight.block.cooking_pot.boil=냄비가 끓음
 subtitles.farmersdelight.block.cutting_board.place_item=아이템을 도마 위에 놓음
 subtitles.farmersdelight.block.cutting_board.remove_item=아이템을 도마 위에서 꺼냄

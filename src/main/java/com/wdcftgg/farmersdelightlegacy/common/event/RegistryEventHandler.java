@@ -36,7 +36,15 @@ public final class RegistryEventHandler {
         Configuration.applyRuntimeOverrides();
     }
 
-    // 声音注册晚于所有物品注册，早于 JSON 配方条件求值。
+    @SubscribeEvent
+    public static void onMissingItems(RegistryEvent.MissingMappings<Item> event) {
+        for (RegistryEvent.MissingMappings.Mapping<Item> mapping : event.getMappings()) {
+            if ("debug_pumpkin_pie".equals(mapping.key.getPath())) {
+                mapping.ignore();
+            }
+        }
+    }
+
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void onRegisterCompatOreDictionary(RegistryEvent.Register<SoundEvent> event) {
         ModOreDictionary.registerCompatOres();

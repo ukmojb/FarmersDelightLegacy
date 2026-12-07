@@ -351,7 +351,6 @@ subtitles.farmersdelight.block.rope_fence_gate.close=繩索閘門被打結
 tooltip.farmersdelight.placeable=可放置
 tooltip.farmersdelight.placeable_sneaking=潛行可放置
 tile.farmersdelight.tomatoes_on_rope.name=繩索上的蕃茄
-farmersdelight.tooltip.debug_item=除錯用物品 - 非供遊玩使用
 subtitles.farmersdelight.block.cooking_pot.boil=湯煲水滾
 subtitles.farmersdelight.block.cutting_board.place_item=物品被放上砧板
 subtitles.farmersdelight.block.cutting_board.remove_item=物品被取下砧板

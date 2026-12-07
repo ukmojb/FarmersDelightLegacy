@@ -351,7 +351,6 @@ subtitles.farmersdelight.block.rope_fence_gate.close=Riggin' Hitch ties
 tooltip.farmersdelight.placeable=Ye can put this down
 tooltip.farmersdelight.placeable_sneaking=Ye can put this down if sneakin'
 tile.farmersdelight.tomatoes_on_rope.name=Tomato Vine Tied to Rigging
-farmersdelight.tooltip.debug_item=Debug item - Oi! Ye ain't supposed ta have this!
 subtitles.farmersdelight.block.cooking_pot.boil=Pot o' Grub boils
 subtitles.farmersdelight.block.cutting_board.place_item=Thingy put down fer choppin'
 subtitles.farmersdelight.block.cutting_board.remove_item=Thingy spared from choppin'

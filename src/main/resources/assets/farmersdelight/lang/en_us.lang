@@ -457,7 +457,6 @@ farmersdelight.configuration.unaffectedByRichSoil=Plants unaffected by Rich Soil
 farmersdelight.configuration.unaffectedByRichSoil.tooltip=Block IDs excluded from Rich Soil bonemeal growth. Append @metadata to match a specific state.
 farmersdelight.configuration.mushroomColonyGrowableOn=Mushroom colony growth ground
 farmersdelight.configuration.mushroomColonyGrowableOn.tooltip=Ground block IDs allowing natural mushroom colony growth. Append @metadata to match a specific state.
-farmersdelight.tooltip.debug_item=Debug item — Not meant for gameplay
 subtitles.farmersdelight.block.cooking_pot.boil=Cooking Pot boils
 subtitles.farmersdelight.block.cutting_board.place_item=Item placed on board
 subtitles.farmersdelight.block.cutting_board.remove_item=Item removed from board

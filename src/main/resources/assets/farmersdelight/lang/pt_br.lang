@@ -351,7 +351,6 @@ subtitles.farmersdelight.block.rope_fence_gate.close=Portão de corda amarra
 tooltip.farmersdelight.placeable=Colocável
 tooltip.farmersdelight.placeable_sneaking=Colocável ao agachar
 tile.farmersdelight.tomatoes_on_rope.name=Cipó de tomates em corda
-farmersdelight.tooltip.debug_item=Item de debug - Não usado durante o jogo
 subtitles.farmersdelight.block.cooking_pot.boil=Panela fervendo
 subtitles.farmersdelight.block.cutting_board.place_item=Item colocado na tábua
 subtitles.farmersdelight.block.cutting_board.remove_item=Item removido da tábua

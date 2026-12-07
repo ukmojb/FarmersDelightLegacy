@@ -109,9 +109,6 @@ public final class ModItems {
 
         BackportContent.lockRegistrationSettings();
         TOMATO = registerFood("tomato", 1, 0.3F);
-        Item debugPumpkinPie = register("debug_pumpkin_pie", new ItemDebugBlock(ModBlocks.pumpkinPie));
-        debugPumpkinPie.setCreativeTab(null);
-        event.getRegistry().register(debugPumpkinPie);
         TOMATO_SEEDS = register("tomato_seeds", new ItemSeeds(ModBlocks.BUDDING_TOMATOES, Blocks.FARMLAND));
         register("cabbage_seeds", new ItemSeeds(ModBlocks.CABBAGES, Blocks.FARMLAND));
         ONION = register("onion", new ItemPlantableFood(2, 0.4F, ModBlocks.ONIONS, Blocks.FARMLAND, ModBlocks.RICH_SOIL_FARMLAND));

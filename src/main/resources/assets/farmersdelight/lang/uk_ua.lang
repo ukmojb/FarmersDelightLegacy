@@ -348,7 +348,6 @@ tile.farmersdelight.green_wall_hanging_canvas_sign.name=Зелена насті�
 tile.farmersdelight.red_wall_hanging_canvas_sign.name=Червона настінна підвісна брезентова вивіска
 tile.farmersdelight.black_wall_hanging_canvas_sign.name=Чорна настінна підвісна брезентова вивіска
 tile.farmersdelight.tomatoes_on_rope.name=Помідори на мотузці
-farmersdelight.tooltip.debug_item=Предмет для налагодження — не призначений для гри
 subtitles.farmersdelight.block.cooking_pot.boil=Каструля кипить
 subtitles.farmersdelight.block.cutting_board.place_item=Предмет покладено на дошку
 subtitles.farmersdelight.block.cutting_board.remove_item=Предмет знято з дошки

@@ -349,7 +349,6 @@ tile.farmersdelight.green_wall_hanging_canvas_sign.name=牆上的懸掛式綠色
 tile.farmersdelight.red_wall_hanging_canvas_sign.name=牆上的懸掛式紅色帆布牌
 tile.farmersdelight.black_wall_hanging_canvas_sign.name=牆上的懸掛式黑色帆布牌
 tile.farmersdelight.tomatoes_on_rope.name=繩索上的番茄植株
-farmersdelight.tooltip.debug_item=除錯用物品 - 非供遊玩使用
 subtitles.farmersdelight.block.cooking_pot.boil=烹飪鍋沸騰
 subtitles.farmersdelight.block.cutting_board.knife_cut=刀子落下
 subtitles.farmersdelight.block.stove.crackle=爐灶龜裂聲

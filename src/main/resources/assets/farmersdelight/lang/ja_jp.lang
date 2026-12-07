@@ -351,7 +351,6 @@ subtitles.farmersdelight.block.rope_fence_gate.close=ロープのフェンスゲ
 tooltip.farmersdelight.placeable=設置可能
 tooltip.farmersdelight.placeable_sneaking=スニークで設置可能
 tile.farmersdelight.tomatoes_on_rope.name=トマト
-farmersdelight.tooltip.debug_item=デバッグアイテム — ゲームプレイでの使用は想定されていません
 subtitles.farmersdelight.block.cooking_pot.boil=鍋が沸騰する
 subtitles.farmersdelight.block.cutting_board.place_item=まな板にアイテムが置かれる
 subtitles.farmersdelight.block.cutting_board.remove_item=まな板からアイテムが取られる
