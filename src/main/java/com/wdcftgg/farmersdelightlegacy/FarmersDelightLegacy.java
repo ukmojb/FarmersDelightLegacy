@@ -14,6 +14,7 @@ import com.wdcftgg.farmersdelightlegacy.common.network.ModNetworkHandler;
 import com.wdcftgg.farmersdelightlegacy.common.recipe.LegacyHeatingRecipe;
 import com.wdcftgg.farmersdelightlegacy.common.recipe.manager.CuttingBoardRecipeManager;
 import com.wdcftgg.farmersdelightlegacy.common.registry.ModDispenserBehaviors;
+import com.wdcftgg.farmersdelightlegacy.common.registry.ModCreativeTab;
 import com.wdcftgg.farmersdelightlegacy.common.registry.ModEntities;
 import com.wdcftgg.farmersdelightlegacy.common.registry.ModTileEntities;
 import com.wdcftgg.farmersdelightlegacy.common.world.RichSoilPineTree;
@@ -54,6 +55,9 @@ public class FarmersDelightLegacy {
 
     @Mod.EventHandler
     public void preInit(FMLPreInitializationEvent event) {
+        if (event.getSide().isClient()) {
+            ModCreativeTab.loadIconConfig(event.getModConfigurationDirectory());
+        }
         Configuration.load(event.getSuggestedConfigurationFile());
         Configuration.applyRuntimeOverrides();
         WanderingTradersBackportCompat.syncTradeTable(event);
